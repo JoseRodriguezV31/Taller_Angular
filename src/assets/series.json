@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Breaking Bad",
+    "channel": "AMC",
+    "seasons": 5,
+    "description": "Un profesor de química se convierte en fabricante de drogas",
+    "webpage": "https://www.amc.com/shows/breaking-bad",
+    "poster": ""
+  },
+  {
+    "id": 2,
+    "name": "Orange Is the New Black",
+    "channel": "Netflix",
+    "seasons": 6,
+    "description": "Drama en una prisión femenina",
+    "webpage": "https://www.netflix.com/title/70242311",
+    "poster": ""
+  },
+  {
+    "id": 3,
+    "name": "Game of Thrones",
+    "channel": "HBO",
+    "seasons": 8,
+    "description": "Fantasía épica medieval",
+    "webpage": "https://www.hbo.com/game-of-thrones",
+    "poster": ""
+  },
+  {
+    "id": 4,
+    "name": "The Big Bang Theory",
+    "channel": "CBS",
+    "seasons": 12,
+    "description": "Comedia sobre científicos geeks",
+    "webpage": "https://www.cbs.com/shows/big_bang_theory/",
+    "poster": ""
+  },
+  {
+    "id": 5,
+    "name": "Sherlock",
+    "channel": "BBC",
+    "seasons": 4,
+    "description": "Detective moderno en Londres",
+    "webpage": "https://www.bbc.co.uk/programmes/b018ttws",
+    "poster": ""
+  },
+  {
+    "id": 6,
+    "name": "A Very English Scandal",
+    "channel": "BBC",
+    "seasons": 2,
+    "description": "Drama histórico británico",
+    "webpage": "https://www.bbc.co.uk/programmes/p060n682",
+    "poster": ""
+  }
+]
